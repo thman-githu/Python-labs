@@ -24,6 +24,9 @@ tom.right(90)
 tom.penup()
 tom.goto(-250, 50)
 tom.pendown()
+
+tom.pensize(1)
+tom.pencolor("black")
 for _ in range(4):
     tom.forward(150)
     tom.left(90)
