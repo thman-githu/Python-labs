@@ -1,0 +1,53 @@
+from turtle import *
+
+screen = Screen()
+window = screen.getcanvas().winfo_toplevel()
+window.attributes("-topmost", True)
+window.update()
+
+tom = Turtle()
+
+tom.speed(10)
+tom.pensize(1)
+tom.pencolor("black")
+
+tom.forward(300)
+tom.backward(600)
+tom.forward(300)
+tom.left(90)
+tom.forward(250)
+tom.backward(500)
+tom.forward(250)
+tom.right(90)
+
+#1. Πάνω αριστερά
+tom.penup()
+tom.goto(-250, 50)
+tom.pendown()
+for _ in range(4):
+    tom.forward(150)
+    tom.left(90)
+
+#2. Πάνω δεξιά
+tom.penup()
+tom.goto( 50, 50)
+tom.pendown()
+
+for _ in range(3):
+    tom.forward(170)
+    tom.left(120)
+       
+#3. Κάτω αριστερά
+tom.penup()
+tom.goto( -220, -50)
+tom.pendown()
+
+for _ in range(6):
+    tom.forward(100)
+    tom.right(60)
+      
+#4. Κάτω δεξιά
+tom.penup()
+tom.goto( 100, -100)
+tom.pendown()
+
