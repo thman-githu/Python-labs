@@ -5,52 +5,55 @@ window = screen.getcanvas().winfo_toplevel()
 window.attributes("-topmost", True)
 window.update()
 
-tom = Turtle()
+tom1 = Turtle()
+tom2 = Turtle()
+tom3 = Turtle()
+tom4 = Turtle()
 
-tom.speed(10)
-tom.pensize(1)
-tom.pencolor("black")
+tom1.speed(10)
+tom1.pensize(1)
+tom1.pencolor("black")
 
-tom.forward(300)
-tom.backward(600)
-tom.forward(300)
-tom.left(90)
-tom.forward(250)
-tom.backward(500)
-tom.forward(250)
-tom.right(90)
+tom1.forward(300)
+tom1.backward(600)
+tom1.forward(300)
+tom1.left(90)
+tom1.forward(250)
+tom1.backward(500)
+tom1.forward(250)
+tom1.right(90)
 
 #1. Πάνω αριστερά
-tom.penup()
-tom.goto(-250, 50)
-tom.pendown()
+tom1.penup()
+tom1.goto(-250, 50)
+tom1.pendown()
 
-tom.pensize(1)
-tom.pencolor("black")
 for _ in range(4):
-    tom.forward(150)
-    tom.left(90)
+    tom1.forward(150)
+    tom1.left(90)
 
 #2. Πάνω δεξιά
-tom.penup()
-tom.goto( 50, 50)
-tom.pendown()
+tom2.penup()
+tom2.goto( 50, 50)
+tom2.pendown()
 
 for _ in range(3):
-    tom.forward(170)
-    tom.left(120)
+    tom2.forward(170)
+    tom2.left(120)
        
 #3. Κάτω αριστερά
-tom.penup()
-tom.goto( -220, -50)
-tom.pendown()
+tom3.penup()
+tom3.goto( -220, -50)
+tom3.pendown()
 
+tom3.pensize(1)
+tom3.pencolor("black")
 for _ in range(6):
-    tom.forward(100)
-    tom.right(60)
+    tom3.forward(100)
+    tom3.right(60)
       
 #4. Κάτω δεξιά
-tom.penup()
-tom.goto( 100, -100)
-tom.pendown()
+tom4.penup()
+tom4.goto( 100, -100)
+tom4.pendown()
 
