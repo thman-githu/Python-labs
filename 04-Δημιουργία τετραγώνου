@@ -5,3 +5,21 @@ tom = Turtle()
 for _ in range(4):
     tom.forward(100)
     tom.left(90)
+
+tom.reset()
+#Δημιουργία τριγώνου:range(3), left(360/3)
+for _ in range(4):
+    tom.forward(100)
+    tom.left(120)
+
+tom.reset()
+#Δημιουργία πενταγώνου:range(5), left(360/5)
+for _ in range(4):
+    tom.forward(100)
+    tom.left(72)
+
+tom.reset()
+#Δημιουργία οκταγώνου:range(8), left(360/8)
+for _ in range(4):
+    tom.forward(100)
+    tom.left(35)
