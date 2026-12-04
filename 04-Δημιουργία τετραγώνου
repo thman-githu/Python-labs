@@ -1,6 +1,7 @@
 from turtle import *
 tom = Turtle()
 
+#Δημιουργία τετραγώνου:range(4), left(360/4)
 for _ in range(4):
     tom.forward(100)
     tom.left(90)
