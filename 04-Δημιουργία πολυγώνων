@@ -1,1 +1,25 @@
+from turtle import *
+tom = Turtle()
 
+#Δημιουργία τετραγώνου:range(4), left(360/4)
+for _ in range(4):
+    tom.forward(100)
+    tom.left(90)
+
+tom.reset()
+#Δημιουργία τριγώνου:range(3), left(360/3)
+for _ in range(3):
+    tom.forward(100)
+    tom.left(120)
+
+tom.reset()
+#Δημιουργία πενταγώνου:range(5), left(360/5)
+for _ in range(5):
+    tom.forward(100)
+    tom.left(72)
+
+tom.reset()
+#Δημιουργία οκταγώνου:range(8), left(360/8)
+for _ in range(8):
+    tom.forward(40)
+    tom.left(45)
