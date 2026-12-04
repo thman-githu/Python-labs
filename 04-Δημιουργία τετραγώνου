@@ -22,4 +22,4 @@ tom.reset()
 #Δημιουργία οκταγώνου:range(8), left(360/8)
 for _ in range(8):
     tom.forward(40)
-    tom.left(35)
+    tom.left(45)
